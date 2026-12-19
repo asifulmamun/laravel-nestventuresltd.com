@@ -10,6 +10,25 @@ It is a small Laravel 10 app. The public site is five Blade pages built from an 
 - Started 2024-05-17; main build finished 2024-06-04.
 - Last update 2025-04-19 (new address, logo and favicon).
 
+## Changelog: fixes applied
+
+| Date | Commit | Fix |
+|---|---|---|
+| 2026-12-19 | `4328ac1` | Six links pointed to template files that do not exist (`index.html`, `about.html`) and gave 404. The Home breadcrumb on the about and policy pages, the footer logo and the home page About "Read More" button now use `route('home')` and `route('about')`. |
+
+## Known issues and security notes
+
+No secrets (`.env`, keys, passwords, tokens) were found in the code or the git history. These issues are recorded but not changed, because each one is a decision for the owner:
+
+- **Open registration:** `/register` lets anyone create an account, though the dashboard has no content.
+- **`vendor/` is committed** (about 8,300 files, 77 MB). It makes shared-hosting upload easy but makes the repo heavy. History is left as it is.
+- **Relative asset paths** (`assets/css/...`) work for the current one-level URLs but break on nested URLs.
+- **About 46 dead template links** still point to files like `service-details.html`, `project-details.html`, `blog.html`, `contact.html` and `faq.html`, and several menu and social links are `#`. The newsletter form has no backend.
+- **Unmerged branch `img`** has 3 commits from 2024-05-18 that add template images; `main` already has them.
+- **`public/.htaccess` is tracked** even though `.gitignore` ignores `.htaccess`.
+- **Template placeholder content** (sample testimonials, 2021 copyright) is still on the site.
+- **No tests** for the public pages; only the Breeze tests exist.
+
 ## Tech stack
 
 - PHP 8.1+ (tested with 8.3), Laravel 10.48, Laravel Breeze, Sanctum

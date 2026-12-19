@@ -11,10 +11,18 @@ Main agent file for **laravel-nestventuresltd.com**, the Nest Ventures Ltd compa
 ## Skills
 - `skills/task-log-manage/SKILL.md`: use when starting, updating or finishing a task, and when writing a log.
 
-## Workflow
-- Plans go in `docs/plans/`, tasks in `docs/tasks/` (one file each, listed in the index), logs in `docs/logs/`.
-- Prepare frontend and backend tasks before starting work.
-- When a task finishes, write a log and add it to `docs/logs/index.md`.
+## Docs convention: tasks, plans and logs
+
+The owner uses the same docs system across projects. Keep it going.
+
+- **Plans** go in `docs/plans/`: one file per larger piece of work.
+- **Tasks** go in `docs/tasks/`: one file per task (`T-XXX-slug.md`), listed in `docs/tasks/index.md` with status `todo`, `doing` or `done`. Prepare frontend and backend tasks before starting work.
+- **Logs** go in `docs/logs/`: when a task finishes, it becomes a log (`YYYY-MM-DD-slug.md`: what was done, files changed, result, open issues) and gets a row in `docs/logs/index.md`.
+- Logs and the logs index start with a **"do not read unless needed"** header. Do not open logs by default; open one only when the index or a task points to it.
+- Over 20 done tasks or logs: move the oldest to an `archive/` folder with its own index.
+- `skills/task-log-manage/SKILL.md` has the exact steps.
+
+**Why:** every agent session starts cold. The task index tells the next agent what is open, and logs keep the history of decisions so nobody redoes or undoes work. The "do not read" header saves tokens, since agents read only the short index and open a log only when it matters. Every agent that finishes work must add its log, so the record stays complete.
 
 ## Project rules
 - Public pages live in `resources/views/frontend/` and use `<x-frontend-layout>` with a `title` slot. Shared header, navbar and footer are in `resources/views/layouts/frontend/app.blade.php`.
