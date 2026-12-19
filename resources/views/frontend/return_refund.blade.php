@@ -10,7 +10,7 @@
                     <h2>Return and Refund Policy</h2>
                     <ul>
                         <li>
-                            <a href="index.html">Home</a>
+                            <a href="{{ route('home') }}">Home</a>
                         </li>
                         <li>
                             <span>Return and Refund Policy</span>

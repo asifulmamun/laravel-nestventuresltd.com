@@ -10,7 +10,7 @@
                     <h2>About</h2>
                     <ul>
                         <li>
-                            <a href="index.html">Home</a>
+                            <a href="{{ route('home') }}">Home</a>
                         </li>
                         <li>
                             <span>About</span>

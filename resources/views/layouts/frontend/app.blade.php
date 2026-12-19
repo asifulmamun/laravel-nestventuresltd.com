@@ -186,7 +186,7 @@
             <div class="col-sm-6 col-lg-4">
                 <div class="footer-item">
                     <div class="footer-logo">
-                        <a class="logo" href="index.html">
+                        <a class="logo" href="{{ route('home') }}">
                             <img src="assets/img/logo-nestventuresltd.png" alt="Logo">
                         </a>
                         <p>At NEST, we empower entrepreneurs to reach their goals with comprehensive training, expert consultancy, strategic networking, and valuable investment opportunities. Partner with us to transform your vision into reality and elevate your business to new heights.

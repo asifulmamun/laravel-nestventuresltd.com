@@ -10,7 +10,7 @@
                     <h2>Terms & Conditions</h2>
                     <ul>
                         <li>
-                            <a href="index.html">Home</a>
+                            <a href="{{ route('home') }}">Home</a>
                         </li>
                         <li>
                             <span>Terms & Conditions</span>

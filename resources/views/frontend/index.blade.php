@@ -73,7 +73,7 @@
                                 <p>NEST Ventures Limited offers expert business consultancy to new entrepreneurs and SMEs, guiding you through every step of your business journey. Our tailored advice and strategies help you overcome challenges and achieve sustainable growth. Partner with us for the expertise you need to succeed.</p>
                             </li>
                         </ul>
-                        <a class="common-btn two" href="about.html">
+                        <a class="common-btn two" href="{{ route('about') }}">
                             Read More
                             <span></span>
                         </a>
